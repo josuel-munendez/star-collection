@@ -1,0 +1,100 @@
+Ferrari 488,3902,V8,710,340
+Lamborghini Aventador,6498,V12,780,355
+Bugatti Chiron,7993,W16,1500,420
+Porsche 911 Turbo,3745,B6,650,330
+McLaren 720S,3994,V8,720,345
+Koenigsegg Jesko,5000,V8,1600,447
+Nissan GT-R,3799,V6,600,315
+Toyota Supra,2998,V6,500,290
+Chevrolet Corvette,6162,V8,670,320
+BMW M4,4395,V8,625,305
+Audi R8,5204,V10,610,330
+Mercedes AMG GT,3982,V8,630,315
+Ferrari F8 Tributo,3902,V8,720,340
+Lamborghini Huracan,5204,V10,640,325
+McLaren Artura,2993,V6,680,330
+Porsche 718 Cayman,2497,B4,420,290
+Aston Martin DBS,5204,V12,725,340
+Bentley Continental,5998,W12,650,335
+Jaguar F-Type,5000,V8,575,300
+Maserati MC20,3000,V6,630,325
+Pagani Huayra,5980,V12,730,370
+Rimac Nevera,0,Electric,1914,412
+Ferrari SF90,3990,V8,1000,340
+Lamborghini Urus,3996,V8,650,305
+Porsche Taycan,0,Electric,762,260
+McLaren 765LT,3994,V8,765,330
+Bugatti Veyron,7993,W16,1200,407
+Koenigsegg Regera,5000,V8,1500,410
+Ferrari LaFerrari,6262,V12,963,350
+Porsche 918 Spyder,4593,V8,887,345
+McLaren P1,3799,V8,916,350
+Aston Martin Valkyrie,6500,V12,1160,400
+Mercedes AMG One,1600,V6,1063,352
+Ferrari 812 Superfast,6496,V12,800,340
+Lamborghini Revuelto,6498,V12,1015,350
+Porsche 911 GT3 RS,3996,B6,525,315
+McLaren GT,3994,V8,620,325
+Audi RS6 Avant,3996,V8,600,305
+BMW M5,4395,V8,625,305
+Mercedes E63 AMG,3982,V8,612,300
+Dodge Challenger Hellcat,6166,V8,717,315
+Ford Mustang Shelby,5200,V8,760,325
+Chevrolet Camaro ZL1,6162,V8,650,315
+Nissan Z,2997,V6,400,250
+Subaru WRX STI,2457,B4,310,255
+Mitsubishi Lancer Evo,1998,B4,405,280
+Volkswagen Golf R,1984,B4,333,270
+Honda Civic Type R,1996,B4,330,275
+Hyundai Elantra N,1998,B4,290,265
+Toyota GR Yaris,1618,B3,268,255
+Ford Focus RS,2261,B4,370,265
+Renault Megane RS,1998,B4,300,260
+Peugeot 308 GTI,1598,B4,270,250
+Fiat 500 Abarth,1368,B4,165,210
+Mini Cooper JCW,1998,B4,231,245
+Audi S3,1984,B4,310,250
+BMW M2,2993,V6,460,280
+Mercedes A45 AMG,1991,B4,421,270
+Volvo S60 Polestar,1969,B4,367,260
+Jaguar XE SV,5000,V8,600,300
+Alfa Romeo Giulia QV,2891,V6,510,307
+Lexus RC F,4969,V8,480,270
+Infiniti Q60,2997,V6,400,260
+Cadillac CT5-V,6162,V8,668,305
+Genesis G80,3799,V6,375,270
+Maserati Quattroporte,3798,V6,430,290
+Porsche Panamera Turbo,3996,V8,630,315
+Bentley Flying Spur,5998,W12,635,330
+Rolls Royce Ghost,6749,V12,563,250
+Ferrari Roma,3855,V8,620,320
+McLaren 570S,3799,V8,570,328
+Aston Martin Vantage,3994,V8,510,315
+Lamborghini Countach,5204,V12,814,355
+Ferrari Daytona SP3,6496,V12,840,340
+Porsche 911 Turbo S,3745,B6,650,330
+Bugatti Divo,7993,W16,1500,380
+Koenigsegg Gemera,2000,V8,1700,400
+Rimac Concept One,0,Electric,1224,355
+Lotus Evija,0,Electric,2012,350
+Pininfarina Battista,0,Electric,1900,350
+Aston Martin DB11,5204,V12,630,325
+Ferrari Portofino,3855,V8,600,320
+Maserati GranTurismo,4691,V8,550,300
+McLaren Speedtail,3994,V8,1070,403
+Koenigsegg Agera RS,5000,V8,1360,447
+Hennessey Venom F5,6500,V8,1842,484
+SSC Tuatara,5900,V8,1750,455
+Lamborghini Sián,6498,V12,819,355
+Ferrari 296 GTB,2992,V6,830,330
+Porsche Carrera GT,5733,V10,612,330
+Mercedes SLR McLaren,5439,V8,626,334
+Audi R8 LMS,5204,V10,585,320
+BMW M8 Competition,4395,V8,625,305
+Lexus LFA,4805,V10,560,325
+Nissan GT-R Nismo,3799,V6,600,315
+Honda NSX,3493,V6,581,307
+Toyota GR Supra,2998,V6,382,250
+Mazda RX-7,1308,Rotary,276,250
+Dodge Viper ACR,8382,V10,645,330
+Chevrolet Corvette ZR1,6162,V8,755,337
