@@ -8,7 +8,7 @@ El juego implementa desde cero sus propias estructuras de datos (lista enlazada,
 
 ## 📖 Descripción
 
-En la institución *Tecnova Academy*, los estudiantes del programa de desarrollo de software fueron seleccionados para participar en un reto académico llamado **Star Collection**: un juego de cartas de autos deportivos en el que cada participante compara las fichas técnicas de su auto (capacidad, caballos de fuerza y velocidad máxima) para quedarse con las cartas de sus rivales.
+En la universidad ***ITM (Instituto Tecnológico Metropolitano)***, los estudiantes del programa de desarrollo de software fueron seleccionados para participar en un reto académico llamado **Star Collection**: un juego de cartas de autos deportivos en el que cada participante compara las fichas técnicas de su auto (capacidad, caballos de fuerza y velocidad máxima) para quedarse con las cartas de sus rivales.
 
 El juego soporta partidas de **2 a 6 jugadores**, ya sean **humanos**, **bots** o una combinación de ambos, con una colección de **100 cartas** cargadas desde un archivo de texto.
 
